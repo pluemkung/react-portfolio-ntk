@@ -20,16 +20,7 @@ const App = () => {
         <Hero />
         {/* <About /> */}
         <Resume />
-{/* --- 🛰 MINIMAL SCANNER LINE --- */}
-<div className="relative h-20 -mt-10 -mb-10 z-50 flex items-center overflow-hidden">
-    <div className="w-full h-[1px] bg-gradient-to-r from-transparent via-white/20 to-transparent relative">
-        {/* จุดนำสายตา (Scanning Dot) */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center gap-4 bg-[#08080a] px-4">
-             <div className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
-             <span className="text-[8px] font-mono text-white/20 uppercase tracking-[0.5em]">Sync_Active</span>
-        </div>
-    </div>
-</div> 
+
         <Transcript/>
 {/* --- 🛰 MINIMAL SCANNER LINE --- */}
 <div className="relative h-20 -mt-10 -mb-10 z-50 flex items-center overflow-hidden">
